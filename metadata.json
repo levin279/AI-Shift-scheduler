@@ -1,0 +1,6 @@
+{
+  "name": "AI Shift Scheduler",
+  "description": "A comprehensive configuration dashboard for restaurant managers to manage staff, hourly wages, unavailable days, and weekly budgets in preparation for automated shift scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
